@@ -1,0 +1,6 @@
+[submodule "upstream/video-shotcraft"]
+	path = upstream/video-shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft.git
+[submodule "upstream/remotion-skills"]
+	path = upstream/remotion-skills
+	url = https://github.com/remotion-dev/skills.git
